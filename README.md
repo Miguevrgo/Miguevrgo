@@ -6,14 +6,14 @@
         <img height="170px" src="https://github-readme-streak-stats-pxa6.vercel.app/?user=Miguevrgo&theme=tokyonight" alt="GitHub Streak"/>
       </td>
       <td>
-        <img height="170px" src="https://readme-ruby.vercel.app/api/top-langs/?username=Miguevrgo&layout=compact&theme=tokyonight&exclude_repo=readme,github-readme-streak-stats" alt="miguevrgo-github"/>
+        <img height="170px" src="https://readme-ruby.vercel.app/api/top-langs/?username=Miguevrgo&layout=compact&theme=tokyonight&exclude_repo=readme,github-readme-streak-stats" alt="miguevrgo-most-used-lang"/>
       </td>
     </tr>
   </table>
 </div>
 
 ## About me
-- 🔭 Pursuing a double degree in **Computer Science & Mathematics**.
+- 🔭 **Computer Science & Maths** at University of Granada (UGR).
 - ♟️ Creator of **Oxide**, the highest-rated Spanish chess engine on the CCRL.
 - ⚡ Focus: **Systems programming**, **non-GC architectures**, and hardware-level performance.
 - 🛠️ Core stack: **Rust**, **Modern C++**, and **C**, open to new paradigms and architectures.
