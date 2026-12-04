@@ -20,12 +20,6 @@
 - 📫 Reach out via **miguevrod@gmail.com**
 - 🌐 Learn more: [My Linkedln](https://www.linkedin.com/in/miguevrgo/)
 
-## Languages and Tools
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=bash,c,cpp,rust,python,java,latex,godot,linux,git,grafana,docker&theme=dark" />
-</a>
-
 ## Top Repositories
 
 [![Projects](https://readme-ruby.vercel.app/api/pin/?username=miguevrgo&repo=Oxide&border_color=7F3FFF&bg_color=0D1117&title_color=C9D1D8&text_color=8B949E&icon_color=7F3FB)](https://github.com/Miguevrgo/Oxide)
